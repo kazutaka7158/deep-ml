@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-04T01:26:30.154Z",
+  "generated_at": "2026-11-04T02:24:40.398Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -385,6 +385,17 @@
       "last_pushed_at": "2026-11-04T01:26:29.552Z",
       "language": "python",
       "lines": 30
+    },
+    "math:456": {
+      "kind": "math",
+      "id": "456",
+      "title": "Least Absolute Deviations as a Linear Program",
+      "difficulty": "medium",
+      "category": "Probabilistic Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/456",
+      "path": "math/0456-least-absolute-deviations-as-a-linear-program",
+      "first_solved_at": "2026-11-04T02:24:39.714Z",
+      "last_pushed_at": "2026-11-04T02:24:39.714Z"
     }
   }
 }
