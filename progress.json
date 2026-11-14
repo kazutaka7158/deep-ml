@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-04T02:24:40.398Z",
+  "generated_at": "2026-11-14T08:19:54.588Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -396,6 +396,19 @@
       "path": "math/0456-least-absolute-deviations-as-a-linear-program",
       "first_solved_at": "2026-11-04T02:24:39.714Z",
       "last_pushed_at": "2026-11-04T02:24:39.714Z"
+    },
+    "problem:1818": {
+      "kind": "problem",
+      "id": "1818",
+      "title": "Robust Line Fitting: Least Absolute Deviations by LP and Huber by IRLS",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/1818",
+      "path": "problems/1818-robust-line-fitting-least-absolute-deviations-by-lp-and-huber-by-irls",
+      "first_solved_at": "2026-11-14T08:19:53.514Z",
+      "last_pushed_at": "2026-11-14T08:19:53.514Z",
+      "language": "python",
+      "lines": 45
     }
   }
 }
